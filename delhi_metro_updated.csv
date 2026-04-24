@@ -1,0 +1,11 @@
+Date,From_Station,To_Station,Distance_km,Duration_min,Passengers,Ticket_Type,Remarks
+2024-01-01,Rajiv Chowk,Kashmere Gate,5,10,50000,Smart Card,Peak Hours
+2024-01-01,Kashmere Gate,Central Secretariat,7,15,40000,Token,Normal
+2024-01-01,Central Secretariat,Hauz Khas,10,20,35000,Smart Card,Peak Hours
+2024-01-01,Hauz Khas,Saket,6,12,30000,Token,Normal
+2024-01-01,Saket,AIIMS,8,18,28000,Smart Card,Weekend
+2024-01-01,AIIMS,New Delhi,12,25,45000,Token,Peak Hours
+2024-01-01,New Delhi,Chandni Chowk,3,8,38000,Smart Card,Normal
+2024-01-01,Chandni Chowk,Kashmere Gate,4,9,36000,Token,Weekend
+2024-01-01,Kashmere Gate,Noida City Centre,20,35,42000,Smart Card,Peak Hours
+2024-01-01,Noida City Centre,Dwarka Sector 21,30,50,39000,Token,Normal
